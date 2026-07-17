@@ -1,101 +1,875 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Innovartus SaaS</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
-    <link rel="stylesheet" href="/static/style.css">
+    <meta
+        name="description"
+        content="Innovartus is a modern cloud-powered task management platform for organizing work, improving productivity, and managing projects."
+    >
 
+    <title>Innovartus | Modern Task Management SaaS</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+    <script
+        src="https://unpkg.com/lucide@latest"
+        defer
+    ></script>
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}"
+        defer
+    ></script>
 </head>
-
 
 <body>
 
+    <div class="page-glow glow-one"></div>
+    <div class="page-glow glow-two"></div>
 
-<div class="main-container">
+    <header class="navbar">
+        <div class="container navbar-content">
 
+            <a href="#" class="brand">
+                <span class="brand-logo">
+                    <i data-lucide="sparkles"></i>
+                </span>
 
-    <div class="card">
+                <span class="brand-name">
+                    Innovartus
+                </span>
+            </a>
 
-        <div class="logo">
-            🚀
-        </div>
+            <nav class="desktop-navigation">
+                <a href="#features">Features</a>
+                <a href="#workspace">Workspace</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#contact">Contact</a>
+            </nav>
 
+            <div class="navbar-actions">
+                <a href="#workspace" class="nav-signin">
+                    Sign in
+                </a>
 
-        <h1>
-            Innovartus Task Management SaaS
-        </h1>
+                <a href="#workspace" class="button button-small">
+                    Start for free
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
 
-
-        <p class="subtitle">
-            Cloud-hosted task management platform powered by AWS Elastic Beanstalk
-        </p>
-
-
-        <div class="task-input">
-
-            <input 
-            type="text"
-            placeholder="Enter a new task..."
+            <button
+                class="mobile-menu-button"
+                id="mobile-menu-button"
+                aria-label="Open navigation menu"
             >
-
-            <button>
-                Add Task
+                <i data-lucide="menu"></i>
             </button>
-
         </div>
 
+        <div class="mobile-navigation" id="mobile-navigation">
+            <a href="#features">Features</a>
+            <a href="#workspace">Workspace</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
 
+    <main>
 
-        <div class="tasks">
+        <section class="hero-section">
+            <div class="container hero-grid">
 
-            <h3>
-                Recent Tasks
-            </h3>
+                <div class="hero-content">
 
+                    <div class="announcement-badge">
+                        <span class="badge-dot"></span>
+                        Cloud-powered productivity platform
 
-            <div class="task-item">
-                <span>
-                    Complete AWS Deployment
-                </span>
+                        <i data-lucide="arrow-right"></i>
+                    </div>
 
-                <span class="status">
-                    Done
-                </span>
+                    <h1>
+                        Organize your work.
+                        <span>Achieve more every day.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Innovartus helps individuals and teams plan tasks,
+                        track progress, and stay focused through one elegant,
+                        reliable, and easy-to-use workspace.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#workspace" class="button button-primary">
+                            Start managing tasks
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                        <a href="#features" class="button button-secondary">
+                            <i data-lucide="play-circle"></i>
+                            Explore features
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="avatar-group">
+                            <div class="avatar avatar-one">JA</div>
+                            <div class="avatar avatar-two">AK</div>
+                            <div class="avatar avatar-three">EM</div>
+                            <div class="avatar avatar-four">+2K</div>
+                        </div>
+
+                        <div>
+                            <div class="rating">
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                                <i data-lucide="star"></i>
+                            </div>
+
+                            <p>Trusted by productive teams and students</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="floating-card floating-card-top">
+                        <div class="floating-icon green">
+                            <i data-lucide="check"></i>
+                        </div>
+
+                        <div>
+                            <strong>Task completed</strong>
+                            <span>Project presentation</span>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-preview">
+
+                        <div class="dashboard-sidebar">
+
+                            <div class="sidebar-logo">
+                                <i data-lucide="sparkles"></i>
+                            </div>
+
+                            <div class="sidebar-menu">
+                                <span class="sidebar-item active">
+                                    <i data-lucide="layout-dashboard"></i>
+                                </span>
+
+                                <span class="sidebar-item">
+                                    <i data-lucide="check-square"></i>
+                                </span>
+
+                                <span class="sidebar-item">
+                                    <i data-lucide="calendar-days"></i>
+                                </span>
+
+                                <span class="sidebar-item">
+                                    <i data-lucide="bar-chart-3"></i>
+                                </span>
+
+                                <span class="sidebar-item">
+                                    <i data-lucide="settings"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-main">
+
+                            <div class="dashboard-header">
+                                <div>
+                                    <span class="dashboard-label">
+                                        OVERVIEW
+                                    </span>
+
+                                    <h3>Good morning, Jeffrey</h3>
+                                    <p>Here is your productivity overview.</p>
+                                </div>
+
+                                <div class="dashboard-profile">
+                                    JE
+                                </div>
+                            </div>
+
+                            <div class="dashboard-stat-grid">
+
+                                <div class="mini-stat-card">
+                                    <div class="stat-icon purple">
+                                        <i data-lucide="list-checks"></i>
+                                    </div>
+
+                                    <div>
+                                        <span>Total tasks</span>
+                                        <strong id="preview-total">12</strong>
+                                    </div>
+                                </div>
+
+                                <div class="mini-stat-card">
+                                    <div class="stat-icon green">
+                                        <i data-lucide="circle-check-big"></i>
+                                    </div>
+
+                                    <div>
+                                        <span>Completed</span>
+                                        <strong id="preview-completed">8</strong>
+                                    </div>
+                                </div>
+
+                                <div class="mini-stat-card">
+                                    <div class="stat-icon orange">
+                                        <i data-lucide="clock-3"></i>
+                                    </div>
+
+                                    <div>
+                                        <span>Pending</span>
+                                        <strong id="preview-pending">4</strong>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="dashboard-content-grid">
+
+                                <div class="preview-task-panel">
+
+                                    <div class="panel-title-row">
+                                        <div>
+                                            <h4>Today’s tasks</h4>
+                                            <p>Stay focused on your priorities</p>
+                                        </div>
+
+                                        <button type="button">
+                                            <i data-lucide="plus"></i>
+                                        </button>
+                                    </div>
+
+                                    <div class="preview-task-list">
+
+                                        <div class="preview-task completed">
+                                            <span class="preview-checkbox">
+                                                <i data-lucide="check"></i>
+                                            </span>
+
+                                            <div>
+                                                <strong>
+                                                    Review cloud report
+                                                </strong>
+                                                <small>Completed</small>
+                                            </div>
+
+                                            <span class="preview-tag">
+                                                Cloud
+                                            </span>
+                                        </div>
+
+                                        <div class="preview-task">
+                                            <span class="preview-checkbox"></span>
+
+                                            <div>
+                                                <strong>
+                                                    Prepare presentation
+                                                </strong>
+                                                <small>Due today</small>
+                                            </div>
+
+                                            <span class="preview-tag pink">
+                                                School
+                                            </span>
+                                        </div>
+
+                                        <div class="preview-task">
+                                            <span class="preview-checkbox"></span>
+
+                                            <div>
+                                                <strong>
+                                                    Update project repository
+                                                </strong>
+                                                <small>Due tomorrow</small>
+                                            </div>
+
+                                            <span class="preview-tag blue">
+                                                DevOps
+                                            </span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="progress-panel">
+                                    <div class="panel-title-row">
+                                        <div>
+                                            <h4>Weekly progress</h4>
+                                            <p>Your completion rate</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-circle">
+                                        <div>
+                                            <strong>68%</strong>
+                                            <span>Completed</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-legend">
+                                        <span>
+                                            <i class="legend-dot completed-dot"></i>
+                                            Completed
+                                        </span>
+
+                                        <span>
+                                            <i class="legend-dot pending-dot"></i>
+                                            Pending
+                                        </span>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+                        <div class="floating-icon purple">
+                            <i data-lucide="trending-up"></i>
+                        </div>
+
+                        <div>
+                            <strong>Productivity up 24%</strong>
+                            <span>This week</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="brand-strip">
+            <div class="container">
+                <p>Designed for modern, productive workflows</p>
+
+                <div class="brand-list">
+                    <span>
+                        <i data-lucide="cloud"></i>
+                        Cloud Ready
+                    </span>
+
+                    <span>
+                        <i data-lucide="shield-check"></i>
+                        Secure
+                    </span>
+
+                    <span>
+                        <i data-lucide="zap"></i>
+                        Fast
+                    </span>
+
+                    <span>
+                        <i data-lucide="smartphone"></i>
+                        Responsive
+                    </span>
+
+                    <span>
+                        <i data-lucide="refresh-cw"></i>
+                        Real-Time
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section section" id="features">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">POWERFUL FEATURES</span>
+
+                    <h2>
+                        Everything you need to work
+                        <span>smarter and faster</span>
+                    </h2>
+
+                    <p>
+                        A beautifully designed task management experience
+                        built to help you stay organized without unnecessary
+                        complexity.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card feature-card-large">
+                        <div class="feature-icon">
+                            <i data-lucide="list-todo"></i>
+                        </div>
+
+                        <h3>Simple task management</h3>
+
+                        <p>
+                            Create, complete, update, and remove tasks from a
+                            clean dashboard that keeps your priorities visible.
+                        </p>
+
+                        <div class="feature-demo">
+                            <div class="demo-task">
+                                <span class="demo-check active">
+                                    <i data-lucide="check"></i>
+                                </span>
+
+                                <span>Complete cloud assignment</span>
+                            </div>
+
+                            <div class="demo-task">
+                                <span class="demo-check"></span>
+                                <span>Review deployment logs</span>
+                            </div>
+
+                            <div class="demo-task">
+                                <span class="demo-check"></span>
+                                <span>Push changes to GitHub</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon green-icon">
+                            <i data-lucide="cloud-cog"></i>
+                        </div>
+
+                        <h3>Cloud connected</h3>
+
+                        <p>
+                            Access your application online with a reliable
+                            cloud deployment and streamlined update process.
+                        </p>
+
+                        <div class="cloud-illustration">
+                            <div class="cloud-node">
+                                <i data-lucide="github"></i>
+                            </div>
+
+                            <span></span>
+
+                            <div class="cloud-node main-node">
+                                <i data-lucide="cloud"></i>
+                            </div>
+
+                            <span></span>
+
+                            <div class="cloud-node">
+                                <i data-lucide="monitor"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon orange-icon">
+                            <i data-lucide="bar-chart-3"></i>
+                        </div>
+
+                        <h3>Progress insights</h3>
+
+                        <p>
+                            Instantly understand completed and pending tasks
+                            through clear productivity statistics.
+                        </p>
+
+                        <div class="insight-bars">
+                            <div class="insight-bar-row">
+                                <span>Monday</span>
+                                <div>
+                                    <i style="width: 72%;"></i>
+                                </div>
+                            </div>
+
+                            <div class="insight-bar-row">
+                                <span>Tuesday</span>
+                                <div>
+                                    <i style="width: 88%;"></i>
+                                </div>
+                            </div>
+
+                            <div class="insight-bar-row">
+                                <span>Wednesday</span>
+                                <div>
+                                    <i style="width: 64%;"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="feature-card feature-card-wide">
+                        <div class="feature-card-content">
+                            <div class="feature-icon blue-icon">
+                                <i data-lucide="smartphone"></i>
+                            </div>
+
+                            <h3>Responsive on every device</h3>
+
+                            <p>
+                                Manage your tasks seamlessly from a desktop,
+                                tablet, or smartphone with a responsive interface
+                                optimized for every screen.
+                            </p>
+
+                            <a href="#workspace" class="text-link">
+                                Open your workspace
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="device-preview">
+                            <div class="device-screen">
+                                <div class="device-header"></div>
+                                <div class="device-line long"></div>
+                                <div class="device-line"></div>
+                                <div class="device-card"></div>
+                                <div class="device-card small"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="workspace-section section" id="workspace">
+            <div class="container workspace-container">
+
+                <div class="workspace-introduction">
+                    <span class="eyebrow">YOUR WORKSPACE</span>
+
+                    <h2>
+                        Turn your plans into
+                        <span>real progress</span>
+                    </h2>
+
+                    <p>
+                        Add your tasks below and manage them directly from the
+                        cloud-powered Innovartus workspace.
+                    </p>
+
+                    <ul class="workspace-benefits">
+                        <li>
+                            <i data-lucide="circle-check-big"></i>
+                            Create and organize tasks instantly
+                        </li>
+
+                        <li>
+                            <i data-lucide="circle-check-big"></i>
+                            Mark work as completed
+                        </li>
+
+                        <li>
+                            <i data-lucide="circle-check-big"></i>
+                            Remove tasks you no longer need
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="task-application">
+
+                    <div class="app-topbar">
+                        <div>
+                            <span class="app-label">TASK DASHBOARD</span>
+                            <h3>My Workspace</h3>
+                            <p>Plan your day and stay productive.</p>
+                        </div>
+
+                        <div class="live-status">
+                            <span></span>
+                            Live
+                        </div>
+                    </div>
+
+                    <form id="task-form" class="task-form">
+                        <div class="task-input-wrapper">
+                            <i data-lucide="plus"></i>
+
+                            <input
+                                type="text"
+                                id="task-input"
+                                placeholder="What would you like to accomplish?"
+                                maxlength="150"
+                                autocomplete="off"
+                                required
+                            >
+                        </div>
+
+                        <button type="submit" class="add-task-button">
+                            Add Task
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </form>
+
+                    <div class="task-statistics">
+
+                        <div class="task-stat">
+                            <div class="task-stat-icon purple">
+                                <i data-lucide="list-checks"></i>
+                            </div>
+
+                            <div>
+                                <span>Total Tasks</span>
+                                <strong id="total-tasks">0</strong>
+                            </div>
+                        </div>
+
+                        <div class="task-stat">
+                            <div class="task-stat-icon green">
+                                <i data-lucide="circle-check-big"></i>
+                            </div>
+
+                            <div>
+                                <span>Completed</span>
+                                <strong id="completed-tasks">0</strong>
+                            </div>
+                        </div>
+
+                        <div class="task-stat">
+                            <div class="task-stat-icon orange">
+                                <i data-lucide="clock-3"></i>
+                            </div>
+
+                            <div>
+                                <span>Pending</span>
+                                <strong id="pending-tasks">0</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="task-content">
+
+                        <div class="task-content-header">
+                            <div>
+                                <h4>Your Tasks</h4>
+                                <p id="task-summary">
+                                    No tasks added yet
+                                </p>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="refresh-button"
+                                id="refresh-button"
+                                aria-label="Refresh tasks"
+                            >
+                                <i data-lucide="refresh-cw"></i>
+                            </button>
+                        </div>
+
+                        <div id="message-box" class="message-box"></div>
+
+                        <div id="task-list" class="task-list"></div>
+
+                        <div id="empty-state" class="empty-state">
+                            <div class="empty-state-icon">
+                                <i data-lucide="clipboard-list"></i>
+                            </div>
+
+                            <h4>No tasks yet</h4>
+
+                            <p>
+                                Create your first task and start building
+                                momentum.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="benefits-section section" id="benefits">
+            <div class="container">
+
+                <div class="benefits-banner">
+
+                    <div class="benefits-content">
+                        <span class="eyebrow light">
+                            BUILT FOR BETTER WORK
+                        </span>
+
+                        <h2>
+                            One simple platform.
+                            Unlimited productivity.
+                        </h2>
+
+                        <p>
+                            Innovartus combines thoughtful design, cloud
+                            technology, and a distraction-free experience to
+                            help you accomplish meaningful work.
+                        </p>
+
+                        <a href="#workspace" class="button button-white">
+                            Get started now
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="benefit-metrics">
+                        <div class="metric-card">
+                            <strong>99.9%</strong>
+                            <span>Reliable access</span>
+                        </div>
+
+                        <div class="metric-card">
+                            <strong>24/7</strong>
+                            <span>Cloud availability</span>
+                        </div>
+
+                        <div class="metric-card">
+                            <strong>100%</strong>
+                            <span>Responsive design</span>
+                        </div>
+
+                        <div class="metric-card">
+                            <strong>Fast</strong>
+                            <span>Automatic deployment</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cta-section section">
+            <div class="container">
+                <div class="cta-box">
+                    <div>
+                        <span class="eyebrow">GET STARTED TODAY</span>
+
+                        <h2>
+                            Ready to take control of your tasks?
+                        </h2>
+
+                        <p>
+                            Build better habits, complete more work, and stay
+                            focused with Innovartus.
+                        </p>
+                    </div>
+
+                    <a href="#workspace" class="button button-primary">
+                        Open your workspace
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="#" class="brand">
+                        <span class="brand-logo">
+                            <i data-lucide="sparkles"></i>
+                        </span>
+
+                        <span class="brand-name">
+                            Innovartus
+                        </span>
+                    </a>
+
+                    <p>
+                        A modern cloud-hosted task management SaaS application
+                        designed for simple, productive work.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+
+                        <a href="#" aria-label="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#workspace">Workspace</a>
+                    <a href="#benefits">Benefits</a>
+                    <a href="/health">System Health</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Cloud Deployment</a>
+                    <a href="#">GitHub Repository</a>
+                    <a href="#">Support</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@innovartus.com">
+                        hello@innovartus.com
+                    </a>
+
+                    <span>Ho, Ghana</span>
+                    <span>Available online 24/7</span>
+                </div>
+
             </div>
 
+            <div class="footer-bottom">
+                <p>
+                    © <span id="current-year"></span> Innovartus.
+                    All rights reserved.
+                </p>
 
-            <div class="task-item">
-
-                <span>
-                    Test Application
-                </span>
-
-                <span class="pending">
-                    Pending
-                </span>
-
+                <div>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
             </div>
-
 
         </div>
-
-
-        <footer>
-            © 2026 Innovartus SaaS
-        </footer>
-
-
-    </div>
-
-
-</div>
-
+    </footer>
 
 </body>
-
 </html>
